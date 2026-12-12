@@ -5,6 +5,6 @@ import 'MenuScaffold.dart';
 class Sapi extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
-    return MenuScaffold(content: Center(child: Text("Ini Halaman Sapi")));
+    return MenuScaffold(content: Center(child: Image.asset("gambar/Sapi.PNG")));
   }
 }
